@@ -1,5 +1,5 @@
 {% set name = "mlflow" %}
-{% set version = "3.18.0" %}
+{% set version = "3.18.1" %}
 
 package:
   name: mlflow-split
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/mlflow/mlflow/archive/refs/tags/v{{ version }}.zip
-  sha256: 2a5a23098f3728bf37bb6be6a0b11df3c44b2a396f5b8cad824c5da810b9dec1
+  sha256: e4821dc978039f55c312f9db008dd067190eae6b81b87c758724357a90efab5d
   patches:
     - 0001-Build-leaner-source-maps.patch
 
